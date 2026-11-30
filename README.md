@@ -42,7 +42,7 @@ external_components:
     components: [hayward_pump]
 ```
 
-You can pin a release tag so later changes on main do not change your build. The example below uses `v1.0.0` as the ref and will work once that release exists.
+You can pin a release tag so later changes on main do not change your build. The example below uses `v1.0.0` as the ref.
 
 ```yaml
 external_components:
